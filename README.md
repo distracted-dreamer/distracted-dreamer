@@ -13,6 +13,6 @@ Software engineer in the Twin Cities, mostly working on platform software and se
 - **Frontend:** React, Tailwind, Playwright
 
 ## Elsewhere
-- Email: esmekelley.elephant491@passmail.net
+- Email: esmehallberg.work175@passmail.net
 - I mentor the software subteam on FIRST Robotics Team 3100.
 
